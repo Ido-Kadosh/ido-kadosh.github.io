@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Moonmash Support</title>
+<meta name="description" content="Help for Moonmash: Planet Merge by KadoshiApps: contact and common questions.">
+<link rel="canonical" href="https://ido-kadosh.github.io/moonmash/support/">
+<link rel="icon" href="../../assets/kadoshiapps-symbol.svg" type="image/svg+xml">
+<style>
+:root{--bg:#faf9fc;--fg:#1b1a2e;--muted:#55536b;--card:#fff;--line:#dedbe7;--accent:#8a1fc7;--accent-soft:#f3e8fb;--focus:#8a1fc7}
+@media (prefers-color-scheme:dark){:root{--bg:#121327;--fg:#ecebf6;--muted:#aeacc6;--card:#1c1e38;--line:#33355a;--accent:#d69bff;--accent-soft:#2a2450;--focus:#d69bff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.skip:focus{left:16px;z-index:9}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;align-items:center;line-height:0}
+.brand img{height:30px;width:auto}
+nav.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+nav.site a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0;display:inline-block}
+nav.site a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+main{padding:28px 0 40px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 6px}
+h2{font-size:1.25rem;line-height:1.3;margin:2em 0 .4em;scroll-margin-top:16px}
+h3{font-size:1.05rem;margin:1.4em 0 .3em;scroll-margin-top:16px}
+p,ul,ol{margin:0 0 .9em}
+ul,ol{padding-left:1.3em}
+li{margin:.2em 0}
+.lead{font-size:1.06rem;color:var(--muted)}
+.updated{color:var(--muted);font-size:.92rem;margin-bottom:1.4em}
+.box{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin:0 0 1.4em}
+.box h2{margin-top:0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 0 1.6em;background:var(--card)}
+.toc ol{margin:.3em 0 0;columns:2 220px;column-gap:24px}
+.toc li{break-inside:avoid}
+.table{overflow-x:auto;margin:0 0 1.2em;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font-size:.85rem;color:var(--muted);font-weight:600}
+td.yes{font-weight:600}
+td.no{color:var(--muted)}
+.games{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin:1em 0 1.6em}
+.game{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.game-head{display:flex;gap:14px;align-items:center}
+.game-head img{width:64px;height:64px;border-radius:15px;flex:none}
+.game h2,.game h3{margin:0;font-size:1.15rem}
+.game p{margin:0}
+.meta{color:var(--muted);font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:4px;font-size:.95rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:8px 16px}
+.soon{display:inline-block;border:1px dashed var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);font-size:.9rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:1em 0}
+.hero{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.hero img{width:min(320px,80%);height:auto;margin:8px 0 12px}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer.site .wrap{padding-top:18px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+@media (max-width:480px){h1{font-size:1.5rem}body{font-size:16.5px}}
+@media print{header.site nav,footer.site,.skip{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../../" aria-label="KadoshiApps home"><picture><source srcset="../../assets/kadoshiapps-wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../assets/kadoshiapps-wordmark-on-light.svg" alt="KadoshiApps" width="156" height="30"></picture></a>
+<nav class="site" aria-label="Site"><ul>
+<li><a href="../../">Home</a></li>
+<li><a href="../../privacy/">Privacy</a></li>
+<li><a href="../../terms/">Terms</a></li>
+<li><a href="../../support/" aria-current="page">Support</a></li>
+</ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<h1>Moonmash Support</h1>
+<p class="lead">Questions, problems or ideas about our games: write to us and we answer by email.</p>
+<div class="box">
+<p><strong>Email:</strong> <a href="mailto:1234kadosh@gmail.com?subject=Moonmash">1234kadosh@gmail.com</a></p>
+<p>It helps to tell us which game, which phone you play on, the game's version (at the bottom of the game's Settings) and what happened.</p>
+</div>
+<div class="box" id="this-game">
+<h2 id="moonmash">Moonmash: Planet Merge</h2>
+<p class="meta">Android and iPhone.</p>
+<details><summary>How do I play?</summary><p>Drag anywhere to move the body in hand around the ring of lanterns, then let go: it falls toward the Little Sun. Two of the same that touch mash into the next size, from Dust up to a Galaxy. If a body rests past the lanterns they turn red; when the ring stays full, the run ends. Settings &gt; How to play shows the rules again.</p></details>
+<details><summary>What is Keep going?</summary><p>When the sky is full you can watch a short video to clear the sky&#x27;s edge and play on, once a run. Continue takes you to your score instead.</p></details>
+<details><summary>I bought Remove ads on another phone</summary><p>Open the Shop (or Settings) and tap Restore purchases while signed in to the same Google or Apple account.</p></details>
+<p><a href="mailto:1234kadosh@gmail.com?subject=Moonmash">Email us about Moonmash</a> · <a href="../../moonmash/privacy/">Moonmash privacy</a></p>
+</div>
+<h2 id="faq">Common questions</h2>
+
+<h3 id="restore">I bought something and it is gone</h3>
+<p>Open the game's Store (or Settings) and tap <strong>Restore purchases</strong>. Use the same Google account (Android) or Apple Account (iPhone) you bought with. One-time purchases, such as removing the ads between levels, come back this way on any phone.</p>
+
+<h3 id="refund">I want a refund</h3>
+<p>Refunds are handled by the store you paid: <a href="https://support.google.com/googleplay/answer/2479637">Google Play</a> or <a href="https://support.apple.com/en-us/118223">Apple</a>. We never see your payment details, so we cannot refund you ourselves. See also our <a href="../../terms/#purchases">Terms of Use</a>.</p>
+
+<h3 id="ads">Ads and privacy</h3>
+<p>Where a game sells a one-time purchase that removes the ads between levels, it is in the game's Store. In the European Economic Area, the UK and Switzerland (and in US states where Google's form applies) you can change your consent answer in the game's <em>Settings &gt; Privacy choices</em>. On iPhone you can change whether a game may track you in <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>. Details: <a href="../../privacy/">Privacy Policy</a>.</p>
+
+<h3 id="progress">My progress on a new phone</h3>
+<p>Progress is kept on your phone; our games have no accounts of their own. If backup is on (Google backup on Android, iCloud Backup on iPhone), your progress comes back when you restore the backup onto the new phone. Games with Google Play Games cloud save (see each game below) also bring your progress back when you sign in with the same Google account. Purchases come back with <em>Restore purchases</em>.</p>
+
+<h3 id="offline">Playing without internet</h3>
+<p>Every game plays offline. Ads, purchases and some extras need a connection now and then.</p>
+
+<h3 id="notifications">Turning reminders off</h3>
+<p>Turn reminders off in the game's Settings, or in your phone's notification settings for the game.</p>
+
+<h3 id="delete">Deleting my data</h3>
+<p>Uninstall the game, or use <em>Settings &gt; Reset progress</em> in the game, to remove what it keeps on your phone. To ask us to delete data held by Google for analytics, or for anything else about your data, email us. More in the <a href="../../privacy/#delete">Privacy Policy</a>.</p>
+
+<h2 id="games">Help for each game</h2>
+<h3 id="crate-crane">Crate Crane: Sort Puzzle</h3>
+<p class="meta">Android and iPhone.</p>
+<details><summary>How do I play?</summary><p>Tap a stack to lift its top crate with the crane, then tap the stack where it should go. A crate can only sit on a crate as big as it or bigger. Sort every colour into its own tower. Settings &gt; How to play shows the rules again, and Undo takes back any move.</p></details>
+<details><summary>I am stuck on a level</summary><p>Undo takes back any move, as often as you like, and a hint shows a good next move.</p></details>
+<p><a href="mailto:1234kadosh@gmail.com?subject=Crate%20Crane">Email us about Crate Crane</a> · <a href="../../crate-crane/privacy/">Crate Crane privacy</a></p>
+<h3 id="slide-bots">Slide Bots: Logic Puzzle</h3>
+<p class="meta">Android.</p>
+<details><summary>How do I play?</summary><p>Swipe a robot and it slides until something stops it. Get the red robot onto its pad in as few moves as you can. Undo takes back any move.</p></details>
+<details><summary>My progress on another Android phone</summary><p>Sign in to Google Play Games in Settings. Your progress then comes back on any Android phone where you sign in with the same Google account. Purchases come back with Restore purchases.</p></details>
+<details><summary>Bought hints and streak freezes</summary><p>They never expire.</p></details>
+<p><a href="mailto:1234kadosh@gmail.com?subject=Slide%20Bots">Email us about Slide Bots</a> · <a href="https://ido-kadosh.github.io/slide-bots-privacy/">Slide Bots privacy</a></p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<span>&copy; 2026 KadoshiApps</span>
+<ul>
+<li><a href="../../privacy/">Privacy</a></li>
+<li><a href="../../terms/">Terms</a></li>
+<li><a href="../../support/">Support</a></li>
+<li><a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a></li>
+</ul>
+</div></footer>
+</body>
+</html>
