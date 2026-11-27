@@ -3,21 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Slide Bots</title>
+<meta name="color-scheme" content="light dark">
+<title>KadoshiApps</title>
+<meta name="description" content="Puzzle games for Android and iPhone by KadoshiApps.">
+<link rel="canonical" href="https://ido-kadosh.github.io/">
+<link rel="icon" href="assets/kadoshiapps-symbol.svg" type="image/svg+xml">
 <style>
-:root{--bg:#141833;--fg:#eef0fb;--muted:#a9afd0;--accent:#ffc746}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,sans-serif}
-main{max-width:640px;margin:0 auto;padding:48px 20px}
-h1{margin:0 0 8px;font-size:2rem}
-p{margin:0 0 16px;color:var(--muted)}
-a{color:var(--accent)}
+:root{--bg:#faf9fc;--fg:#1b1a2e;--muted:#55536b;--card:#fff;--line:#dedbe7;--accent:#8a1fc7;--accent-soft:#f3e8fb;--focus:#8a1fc7}
+@media (prefers-color-scheme:dark){:root{--bg:#121327;--fg:#ecebf6;--muted:#aeacc6;--card:#1c1e38;--line:#33355a;--accent:#d69bff;--accent-soft:#2a2450;--focus:#d69bff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.skip:focus{left:16px;z-index:9}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;align-items:center;line-height:0}
+.brand img{height:30px;width:auto}
+nav.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+nav.site a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0;display:inline-block}
+nav.site a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+main{padding:28px 0 40px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 6px}
+h2{font-size:1.25rem;line-height:1.3;margin:2em 0 .4em;scroll-margin-top:16px}
+h3{font-size:1.05rem;margin:1.4em 0 .3em;scroll-margin-top:16px}
+p,ul,ol{margin:0 0 .9em}
+ul,ol{padding-left:1.3em}
+li{margin:.2em 0}
+.lead{font-size:1.06rem;color:var(--muted)}
+.updated{color:var(--muted);font-size:.92rem;margin-bottom:1.4em}
+.box{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin:0 0 1.4em}
+.box h2{margin-top:0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 0 1.6em;background:var(--card)}
+.toc ol{margin:.3em 0 0;columns:2 220px;column-gap:24px}
+.toc li{break-inside:avoid}
+.table{overflow-x:auto;margin:0 0 1.2em;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font-size:.85rem;color:var(--muted);font-weight:600}
+td.yes{font-weight:600}
+td.no{color:var(--muted)}
+.games{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin:1em 0 1.6em}
+.game{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.game-head{display:flex;gap:14px;align-items:center}
+.game-head img{width:64px;height:64px;border-radius:15px;flex:none}
+.game h2,.game h3{margin:0;font-size:1.15rem}
+.game p{margin:0}
+.meta{color:var(--muted);font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:4px;font-size:.95rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:8px 16px}
+.soon{display:inline-block;border:1px dashed var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);font-size:.9rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:1em 0}
+.hero{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.hero img{width:min(320px,80%);height:auto;margin:8px 0 12px}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer.site .wrap{padding-top:18px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+@media (max-width:480px){h1{font-size:1.5rem}body{font-size:16.5px}}
+@media print{header.site nav,footer.site,.skip{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
-<main>
-<h1>Slide Bots</h1>
-<p>A sliding-robot logic puzzle for Android. Swipe a robot and it slides until something stops it. Get the red robot onto its pad.</p>
-<p><a href="https://ido-kadosh.github.io/slide-bots-privacy/">Privacy policy</a></p>
-</main>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="" aria-label="KadoshiApps home"><picture><source srcset="assets/kadoshiapps-wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="assets/kadoshiapps-wordmark-on-light.svg" alt="KadoshiApps" width="156" height="30"></picture></a>
+<nav class="site" aria-label="Site"><ul>
+<li><a href="./" aria-current="page">Games</a></li>
+<li><a href="privacy/">Privacy</a></li>
+<li><a href="terms/">Terms</a></li>
+<li><a href="support/">Support</a></li>
+</ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="hero">
+<h1>Puzzle games by KadoshiApps</h1>
+<p class="lead">KadoshiApps is a small independent studio. We make puzzle games for phones. Every one of them plays offline and needs no account.</p>
+</div>
+
+<h2 id="games">Our games</h2>
+<div class="games">
+<article class="game" id="crate-crane">
+<div class="game-head"><img src="assets/games/crate-crane.png" alt="" width="64" height="64"><div><h3>Crate Crane: Sort Puzzle</h3><p class="meta">Android and iPhone</p></div></div>
+<p>Stack coloured crates, big under small. A calm Tower of Hanoi logic puzzle.</p>
+<div class="cta"><span class="soon">Coming soon</span></div>
+<div class="links"><a href="crate-crane/privacy/">Privacy</a><a href="crate-crane/support/">Support</a></div>
+</article>
+<article class="game" id="slide-bots">
+<div class="game-head"><img src="assets/games/slide-bots.png" alt="" width="64" height="64"><div><h3>Slide Bots: Logic Puzzle</h3><p class="meta">Android</p></div></div>
+<p>Swipe a robot. It slides until it hits something. Get the red robot onto its pad.</p>
+<div class="cta"><span class="soon">In testing on Google Play</span></div>
+<div class="links"><a href="https://ido-kadosh.github.io/slide-bots-privacy/">Privacy</a><a href="slide-bots/support/">Support</a></div>
+</article>
+</div>
+
+<h2 id="help">Help and policies</h2>
+<ul>
+<li><a href="privacy/">Privacy policy</a>: what our games collect, which services they use, and your choices.</li>
+<li><a href="terms/">Terms of use</a>: the rules for playing our games and buying in them.</li>
+<li><a href="support/">Support</a>: answers to common questions, and how to reach us.</li>
+</ul>
+<p>Write to us at <a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a>. We read every email and answer by email.</p>
+<p class="meta">This website uses no cookies and no tracking.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<span>&copy; 2026 KadoshiApps</span>
+<ul>
+<li><a href="privacy/">Privacy</a></li>
+<li><a href="terms/">Terms</a></li>
+<li><a href="support/">Support</a></li>
+<li><a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a></li>
+</ul>
+</div></footer>
 </body>
 </html>

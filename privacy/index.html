@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Privacy Policy | KadoshiApps</title>
+<meta name="description" content="Privacy policy for every game by KadoshiApps.">
+<link rel="canonical" href="https://ido-kadosh.github.io/privacy/">
+<link rel="icon" href="../assets/kadoshiapps-symbol.svg" type="image/svg+xml">
+<style>
+:root{--bg:#faf9fc;--fg:#1b1a2e;--muted:#55536b;--card:#fff;--line:#dedbe7;--accent:#8a1fc7;--accent-soft:#f3e8fb;--focus:#8a1fc7}
+@media (prefers-color-scheme:dark){:root{--bg:#121327;--fg:#ecebf6;--muted:#aeacc6;--card:#1c1e38;--line:#33355a;--accent:#d69bff;--accent-soft:#2a2450;--focus:#d69bff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px}
+.skip:focus{left:16px;z-index:9}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;align-items:center;line-height:0}
+.brand img{height:30px;width:auto}
+nav.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+nav.site a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0;display:inline-block}
+nav.site a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+main{padding:28px 0 40px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 6px}
+h2{font-size:1.25rem;line-height:1.3;margin:2em 0 .4em;scroll-margin-top:16px}
+h3{font-size:1.05rem;margin:1.4em 0 .3em;scroll-margin-top:16px}
+p,ul,ol{margin:0 0 .9em}
+ul,ol{padding-left:1.3em}
+li{margin:.2em 0}
+.lead{font-size:1.06rem;color:var(--muted)}
+.updated{color:var(--muted);font-size:.92rem;margin-bottom:1.4em}
+.box{background:var(--accent-soft);border-radius:14px;padding:16px 18px;margin:0 0 1.4em}
+.box h2{margin-top:0}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 0 1.6em;background:var(--card)}
+.toc ol{margin:.3em 0 0;columns:2 220px;column-gap:24px}
+.toc li{break-inside:avoid}
+.table{overflow-x:auto;margin:0 0 1.2em;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font-size:.85rem;color:var(--muted);font-weight:600}
+td.yes{font-weight:600}
+td.no{color:var(--muted)}
+.games{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin:1em 0 1.6em}
+.game{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.game-head{display:flex;gap:14px;align-items:center}
+.game-head img{width:64px;height:64px;border-radius:15px;flex:none}
+.game h2,.game h3{margin:0;font-size:1.15rem}
+.game p{margin:0}
+.meta{color:var(--muted);font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:4px;font-size:.95rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:8px 16px}
+.soon{display:inline-block;border:1px dashed var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);font-size:.9rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:1em 0}
+.hero{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.hero img{width:min(320px,80%);height:auto;margin:8px 0 12px}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer.site .wrap{padding-top:18px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0;padding:0}
+@media (max-width:480px){h1{font-size:1.5rem}body{font-size:16.5px}}
+@media print{header.site nav,footer.site,.skip{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../" aria-label="KadoshiApps home"><picture><source srcset="../assets/kadoshiapps-wordmark-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="../assets/kadoshiapps-wordmark-on-light.svg" alt="KadoshiApps" width="156" height="30"></picture></a>
+<nav class="site" aria-label="Site"><ul>
+<li><a href="../">Games</a></li>
+<li><a href="../privacy/" aria-current="page">Privacy</a></li>
+<li><a href="../terms/">Terms</a></li>
+<li><a href="../support/">Support</a></li>
+</ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<h1>Privacy Policy</h1>
+<p class="updated">Effective November 27, 2026. This policy covers every game by KadoshiApps and this website.</p>
+
+<p>KadoshiApps (&quot;we&quot;, &quot;us&quot;) makes puzzle games for Android and iPhone. This page explains what information our games use, which outside services receive it, and the choices you have. Each game uses only some of the services below: the table <a href="#games">Which game uses what</a> shows exactly which.</p>
+<p><strong>Contact:</strong> KadoshiApps, <a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a>. Questions, requests and complaints about privacy go to this address.</p>
+
+<nav class="toc" aria-label="On this page"><strong>On this page</strong>
+<ol>
+<li><a href="#short">In short</a></li>
+<li><a href="#device">What stays on your device</a></li>
+<li><a href="#services">Services our games use</a></li>
+<li><a href="#games">Which game uses what</a></li>
+<li><a href="#consent">Your consent choices</a></li>
+<li><a href="#sharing">Who receives data</a></li>
+<li><a href="#retention">How long data is kept</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#children">Children</a></li>
+<li><a href="#rights">Your rights</a></li>
+<li><a href="#delete">Deleting your data</a></li>
+<li><a href="#website">This website</a></li>
+<li><a href="#changes">Changes to this policy</a></li>
+</ol></nav>
+
+<h2 id="short">In short</h2>
+<ul>
+<li>Our games have no accounts of their own and never ask for your name, email address or phone number.</li>
+<li>Your progress is kept on your phone.</li>
+<li>To show ads, count how the games are played and fix crashes, our games use services from Google. Purchases are handled by Google Play or Apple. These services receive device information and identifiers, as described below.</li>
+<li>We do not sell your personal information for money, and we run no servers of our own.</li>
+<li>Where the law asks for it (for example in the European Economic Area, the UK and Switzerland), the game asks for your consent first, and you can change your answer at any time.</li>
+</ul>
+
+<h2 id="device">What stays on your device</h2>
+<p>Your progress, settings, hints and purchases are stored in the game on your phone. We do not receive them. If backup is turned on in your phone's settings, Google (on Android) or Apple (iCloud Backup on iPhone) may back up this game data to your account and restore it on a new phone. Google and Apple handle that backup; we do not receive it.</p>
+<p>Uninstalling a game removes the data it stored on your phone. Most games also have <em>Settings &gt; Reset progress</em>.</p>
+
+<h2 id="services">Services our games use</h2>
+<p>Each part below names the service, what it receives and why, and links to the provider's own privacy policy. A game that does not use a service sends it nothing.</p>
+<h3 id="svc-ads">Advertising: Google AdMob</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p>Our games are free and show ads through <strong>Google AdMob</strong>. To show and measure ads and to prevent fraud, AdMob and Google may collect your device's <strong>advertising identifier</strong>, your <strong>IP address</strong> (from which they estimate your approximate location), information about your device and the game, and how you interact with the ads.</p><p>Personalised ads are shown only as your consent answer allows (see <a href="#consent">Your consent choices</a>). On iPhone, ads use the advertising identifier only if you allow tracking.</p><p>More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>, <a href="https://policies.google.com/technologies/ads">How Google uses advertising</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3 id="svc-analytics">Analytics: Firebase Analytics (Google)</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p><strong>Firebase Analytics</strong> tells us how a game is played: which screens and levels are opened, how long levels take, which buttons are used, which items are bought (never payment details), the game's version, and general device information such as device model, system version and country. Each install gets a <strong>random ID</strong> that is not linked to your name. We use it to fix hard levels and bugs and to count sales.</p><p>In the European Economic Area, the UK and Switzerland, Analytics follows your answer in Google's consent form: if you do not agree, it stores no ID or analytics data on your device.</p><p>More: <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3 id="svc-crash">Crash reports: Firebase Crashlytics (Google)</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p>If a game crashes, <strong>Firebase Crashlytics</strong> sends a crash report: what the game was doing at that moment (a technical stack trace), the game's version, device model, system version and a random installation ID. We use it only to fix crashes.</p><p>More: <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
+<h3 id="svc-purchases">Purchases: Google Play Billing and Apple In-App Purchase</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p>Purchases are processed by <strong>Google Play</strong> (Android) or <strong>Apple's App Store</strong> (iPhone). We never see or store your card or other payment details. The game receives a record of the purchase (which item, an order number and the date) so it can give you the item and restore it later.</p><p>More: <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+<h3 id="svc-play-games">Sign-in and cloud save: Google Play Games (Android)</h3>
+<p class="meta">Used by: <a href="#slide-bots">Slide Bots</a>.</p>
+<p>Some of our Android games let you sign in to <strong>Google Play Games</strong>. Signing in is optional: you can play the whole game without it. Google handles the sign-in. From Google the game gets your Play Games name and player ID, keeps them on your phone, and does not send them to us, to Analytics or to advertisers.</p><p>In games with cloud save, while you are signed in the game keeps a copy of your progress and settings in your own Google account (Play Games Saved Games), so you can continue on another phone. We cannot see it.</p><p>To delete that copy: uninstall the game from your phones first, then in the Play Store app tap your profile picture, then <em>Settings &gt; General &gt; Play Games profile &gt; Privacy &amp; settings &gt; Your data &gt; Delete profile &amp; game data &gt; Delete individual game data</em> (<a href="https://support.google.com/googleplay/answer/9130646">Google's steps</a>). More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3 id="svc-reminders">Reminders (on your phone only)</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p>Some games can show a reminder notification. It is set up on your phone, and no information is sent anywhere for it. The phone asks your permission first, and you can turn reminders off in the game's Settings or in your phone's notification settings.</p>
+
+<h2 id="games">Which game uses what</h2>
+<p>&quot;Yes&quot; means the game uses that service on the platforms shown. The game's own part below lists any details that apply only to it.</p>
+<div class="table" role="region" aria-label="Services by game" tabindex="0">
+<table>
+<thead><tr><th scope="col">Service</th><th scope="col"><a href="#crate-crane">Crate Crane</a></th><th scope="col"><a href="#slide-bots">Slide Bots</a></th></tr></thead>
+<tbody>
+<tr><th scope="row">Platforms</th><td>Android and iPhone</td><td>Android</td></tr>
+<tr><th scope="row"><a href="#svc-ads">Ads (Google AdMob)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><a href="#svc-analytics">Analytics (Firebase)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><a href="#svc-crash">Crash reports (Crashlytics)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><a href="#svc-purchases">Purchases</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><a href="#svc-play-games">Sign-in and cloud save (Play Games)</a></th><td class="no">No</td><td class="yes">Yes, with cloud save</td></tr>
+<tr><th scope="row"><a href="#svc-reminders">Reminders (local)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="crate-crane">Crate Crane: Sort Puzzle</h3>
+<p class="meta">Android and iPhone. Coming soon.</p>
+<p>It uses:</p>
+<ul>
+<li><a href="#svc-ads">Ads (Google AdMob)</a></li>
+<li><a href="#svc-analytics">Analytics (Firebase)</a></li>
+<li><a href="#svc-crash">Crash reports (Crashlytics)</a></li>
+<li><a href="#svc-purchases">Purchases</a></li>
+<li><a href="#svc-reminders">Reminders (local)</a></li>
+</ul>
+<p>It does not use: Sign-in and cloud save (Play Games).</p>
+<p>Things you can buy: no ads between levels, a starter pack, hint packs.</p>
+<ul>
+<li>Reminders: at most one notification a day, in the evening, none on a day you already opened the game, and none after a week away. The phone asks your permission first.</li>
+<li>Ads are requested with a maximum content rating of PG.</li>
+<li>Analytics is told that a purchase happened (which item), to count sales.</li>
+</ul>
+<h3 id="slide-bots">Slide Bots: Logic Puzzle</h3>
+<p class="meta">Android. In testing on Google Play.</p>
+<p>Slide Bots has its own privacy policy, which is the full policy for that game: <a href="https://ido-kadosh.github.io/slide-bots-privacy/">https://ido-kadosh.github.io/slide-bots-privacy/</a>. The summary here says the same in brief.</p>
+<p>It uses:</p>
+<ul>
+<li><a href="#svc-ads">Ads (Google AdMob)</a></li>
+<li><a href="#svc-analytics">Analytics (Firebase)</a></li>
+<li><a href="#svc-crash">Crash reports (Crashlytics)</a></li>
+<li><a href="#svc-purchases">Purchases</a></li>
+<li><a href="#svc-play-games">Sign-in and cloud save (Play Games)</a></li>
+<li><a href="#svc-reminders">Reminders (local)</a></li>
+</ul>
+<p>Things you can buy: Premium, no ads between levels, hint packs, board themes, streak freezes.</p>
+<ul>
+<li>The Daily reminder: at most one notification a day, around the time you usually play, and none on days you already played the Daily. To pick the time and the words it keeps a few recent opening times and taps on your phone only.</li>
+<li>Google Play Games sign-in is optional. While you are signed in, one copy of your progress is kept in your own Google account; the game gets your Play Games name and player ID and keeps them on your phone.</li>
+</ul>
+
+<h2 id="consent">Your consent choices</h2>
+<ul>
+<li><strong>European Economic Area, UK and Switzerland:</strong> on first start, the game shows Google's consent form before it collects analytics data or shows personalised ads. Analytics and personalised ads follow your answer. If you do not agree, ads can still be shown, without personalisation, so the game stays free.</li>
+<li><strong>US states with privacy laws:</strong> where Google's form applies, it lets you opt out of the use of your data for personalised ads.</li>
+<li><strong>Change your answer:</strong> in the game, <em>Settings &gt; Privacy choices</em> (shown where the form applies).</li>
+<li><strong>iPhone tracking:</strong> before ads can use your iPhone's advertising identifier, Apple asks whether the game may track you. If you choose &quot;Ask App Not to Track&quot;, the game plays the same and ads show without that identifier. Change it later in <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em> on your iPhone.</li>
+<li><strong>Android advertising ID:</strong> you can reset or delete it, or opt out of personalised ads, in your phone's <em>Settings &gt; Google &gt; Ads</em> (the name can differ by phone).</li>
+<li><strong>Notifications:</strong> the phone asks before any game can show one. Turn reminders off in the game's Settings or in your phone's notification settings.</li>
+</ul>
+<p>In the European Economic Area and the UK, the legal bases we rely on are: your consent for analytics and personalised ads; our legitimate interest in keeping the games free with non-personalised ads, preventing ad fraud and fixing crashes; and performing our contract with you to deliver purchases.</p>
+
+<h2 id="sharing">Who receives data</h2>
+<p>Data leaves your phone only to the services named above: Google (AdMob, Firebase and, on Android, Google Play) and, for purchases and backup on iPhone, Apple. We see only summaries and crash reports in Google's Firebase console; we cannot see your purchases' payment details, your backups or your saved games.</p>
+<p>We use these services only under their data protection terms (for example Google's Ads and Firebase data processing terms), which require them to protect your data at least as well as this policy describes. Google and Apple may process data in the United States and other countries, with the safeguards their policies describe (such as the EU Standard Contractual Clauses).</p>
+<p>We do not sell your personal information for money. Under some US state laws, letting an ad network use device data to show personalised ads can count as &quot;sharing&quot; or &quot;targeted advertising&quot;; you can opt out as described in <a href="#consent">Your consent choices</a>. We may also disclose information if the law requires it.</p>
+
+<h2 id="retention">How long data is kept</h2>
+<ul>
+<li><strong>On your phone:</strong> until you reset progress or uninstall the game.</li>
+<li><strong>Analytics (Firebase):</strong> data tied to the random install ID is kept for at most 14 months, then deleted by Google.</li>
+<li><strong>Crash reports (Crashlytics):</strong> kept for 90 days, then deleted by Google.</li>
+<li><strong>Ads (AdMob) and purchases (Google Play, Apple):</strong> kept by Google and Apple as their privacy policies describe.</li>
+<li><strong>Emails you send us:</strong> kept as long as we need them to answer you and handle your request, then deleted.</li>
+</ul>
+
+<h2 id="security">Security</h2>
+<p>The services our games use send data over encrypted connections (HTTPS). We hold no database of players and run no servers of our own. Only we can open our developer accounts with Google and Apple, where the summaries and crash reports are.</p>
+
+<h2 id="children">Children</h2>
+<p>Our games are made for players aged 13 and over and are not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has given us personal information, email us and we will delete what we can.</p>
+
+<h2 id="rights">Your rights</h2>
+<p>Depending on where you live (for example under the EU and UK GDPR or US state laws such as the CCPA), you can ask us to tell you what personal information we have about you, to give you a copy, to correct it or delete it, to stop or limit using it, and to withdraw your consent. You can also object to how we use it, and you can complain to your local data protection authority. We will not treat you differently for using these rights.</p>
+<p>To use a right, email <a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a> with the game's name and what you want. We answer within 30 days. Because our games do not know your name, we may ask for details that help us find the data (for example the game, the phone and roughly when you played). Much of the data is held by Google and Apple, who also offer their own tools (linked above).</p>
+
+<h2 id="delete">Deleting your data</h2>
+<ul>
+<li><strong>On your phone:</strong> uninstall the game, or use <em>Settings &gt; Reset progress</em> in the game.</li>
+<li><strong>Analytics, crash reports and ads:</strong> email us and we will ask Google to delete analytics data tied to your install. Resetting or deleting your advertising ID (see <a href="#consent">Your consent choices</a>) also breaks the link to earlier ad data.</li>
+<li><strong>Saved games in Google Play Games</strong> (only in games that use it): see that service above for Google's steps.</li>
+</ul>
+
+<h2 id="website">This website</h2>
+<p>These pages use no cookies, no analytics and no trackers, and load nothing from other sites. The site is hosted by GitHub Pages, which logs visitors' IP addresses for security (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</p>
+
+<h2 id="changes">Changes to this policy</h2>
+<p>When this policy changes, we update it here and change the date at the top. If a change is important, we also say so in the games where it matters. Earlier versions are available on request.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+<span>&copy; 2026 KadoshiApps</span>
+<ul>
+<li><a href="../privacy/">Privacy</a></li>
+<li><a href="../terms/">Terms</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="mailto:1234kadosh@gmail.com">1234kadosh@gmail.com</a></li>
+</ul>
+</div></footer>
+</body>
+</html>
