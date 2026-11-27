@@ -133,9 +133,9 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <h3 id="svc-purchases">Purchases: Google Play Billing and Apple In-App Purchase</h3>
 <p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
 <p>Purchases are processed by <strong>Google Play</strong> (Android) or <strong>Apple's App Store</strong> (iPhone). We never see or store your card or other payment details. The game receives a record of the purchase (which item, an order number and the date) so it can give you the item and restore it later.</p><p>More: <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
-<h3 id="svc-play-games">Sign-in and cloud save: Google Play Games (Android)</h3>
-<p class="meta">Used by: <a href="#slide-bots">Slide Bots</a>.</p>
-<p>Some of our Android games let you sign in to <strong>Google Play Games</strong>. Signing in is optional: you can play the whole game without it. Google handles the sign-in. From Google the game gets your Play Games name and player ID, keeps them on your phone, and does not send them to us, to Analytics or to advertisers.</p><p>In games with cloud save, while you are signed in the game keeps a copy of your progress and settings in your own Google account (Play Games Saved Games), so you can continue on another phone. We cannot see it.</p><p>To delete that copy: uninstall the game from your phones first, then in the Play Store app tap your profile picture, then <em>Settings &gt; General &gt; Play Games profile &gt; Privacy &amp; settings &gt; Your data &gt; Delete profile &amp; game data &gt; Delete individual game data</em> (<a href="https://support.google.com/googleplay/answer/9130646">Google's steps</a>). More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3 id="svc-play-games">Sign-in and cloud save: Google Play Games (Android), Game Center and iCloud (iPhone, iPad)</h3>
+<p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
+<p>Our games let you sign in to <strong>Google Play Games</strong> on Android and to <strong>Game Center</strong> on iPhone and iPad. Signing in is optional: you can play the whole game without it, and the game never waits for it. Google or Apple handles the sign-in. From them the game gets your player name and player ID, keeps them on your device, and does not send them to us, to Analytics or to advertisers.</p><p>While you are signed in, the game keeps one copy of your progress in your own account, so you can continue on another device: in your Google account on Android (Play Games Saved Games), in your iCloud on iPhone and iPad (iCloud key-value storage). The copy holds your levels, stars and moves, Daily days and streak, streak freezes, hints, looks you earned and some settings. It holds no payment details and no purchases (the store restores those), and we cannot see it. Reset progress, while you are signed in, also resets that copy.</p><p>To delete the copy on Android: uninstall the game from your phones first, then in the Play Store app tap your profile picture, then <em>Settings &gt; General &gt; Play Games profile &gt; Privacy &amp; settings &gt; Your data &gt; Delete profile &amp; game data &gt; Delete individual game data</em> (<a href="https://support.google.com/googleplay/answer/9130646">Google's steps</a>). On iPhone and iPad: <em>Settings &gt; your name &gt; iCloud &gt; Storage</em> (or <em>Manage Account Storage</em>), then the game, then <em>Delete Data from iCloud</em> (<a href="https://support.apple.com/en-us/108922">Apple's steps</a>). More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center and privacy</a>.</p>
 <h3 id="svc-reminders">Reminders (on your phone only)</h3>
 <p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#slide-bots">Slide Bots</a>.</p>
 <p>Some games can show a reminder notification. It is set up on your phone, and no information is sent anywhere for it. The phone asks your permission first, and you can turn reminders off in the game's Settings or in your phone's notification settings.</p>
@@ -151,7 +151,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <tr><th scope="row"><a href="#svc-analytics">Analytics (Firebase)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-crash">Crash reports (Crashlytics)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-purchases">Purchases</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-<tr><th scope="row"><a href="#svc-play-games">Sign-in and cloud save (Play Games)</a></th><td class="no">No</td><td class="yes">Yes, with cloud save</td></tr>
+<tr><th scope="row"><a href="#svc-play-games">Sign-in and cloud save</a></th><td class="yes">Yes, with cloud save</td><td class="yes">Yes, with cloud save</td></tr>
 <tr><th scope="row"><a href="#svc-reminders">Reminders (local)</a></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 </tbody>
 </table>
@@ -164,14 +164,15 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><a href="#svc-analytics">Analytics (Firebase)</a></li>
 <li><a href="#svc-crash">Crash reports (Crashlytics)</a></li>
 <li><a href="#svc-purchases">Purchases</a></li>
+<li><a href="#svc-play-games">Sign-in and cloud save</a></li>
 <li><a href="#svc-reminders">Reminders (local)</a></li>
 </ul>
-<p>It does not use: Sign-in and cloud save (Play Games).</p>
 <p>Things you can buy: no ads between levels, a starter pack, hint packs.</p>
 <ul>
 <li>Reminders: at most one notification a day, in the evening, none on a day you already opened the game, and none after a week away. The phone asks your permission first.</li>
 <li>Ads are requested with a maximum content rating of PG.</li>
 <li>Analytics is told that a purchase happened (which item and its price), to count sales.</li>
+<li>Sign-in and cloud save: optional Google Play Games (Android) or Game Center (iPhone, iPad). While you are signed in, one copy of your progress (levels, stars, moves, Daily days and streak, freezes, hints, earned looks) is kept in your own Google account or iCloud, never with us; purchases are not in it.</li>
 </ul>
 <h3 id="slide-bots">Slide Bots: Logic Puzzle</h3>
 <p class="meta">Android.</p>
@@ -182,7 +183,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><a href="#svc-analytics">Analytics (Firebase)</a></li>
 <li><a href="#svc-crash">Crash reports (Crashlytics)</a></li>
 <li><a href="#svc-purchases">Purchases</a></li>
-<li><a href="#svc-play-games">Sign-in and cloud save (Play Games)</a></li>
+<li><a href="#svc-play-games">Sign-in and cloud save</a></li>
 <li><a href="#svc-reminders">Reminders (local)</a></li>
 </ul>
 <p>Things you can buy: Premium, no ads between levels, hint packs, board themes, streak freezes.</p>
