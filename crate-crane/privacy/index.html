@@ -84,7 +84,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 </div></header>
 <main id="main"><div class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Effective November 27, 2026. This policy covers every game by KadoshiApps and this website.</p>
+<p class="updated">Effective November 29, 2026. This policy covers every game by KadoshiApps and this website.</p>
 <div class="box" id="this-game"><h2>Crate Crane: Sort Puzzle</h2><p>This is the privacy policy for Crate Crane: Sort Puzzle. It covers every KadoshiApps game. Crate Crane uses only the services below; the details are in <a href="#crate-crane">its own part</a> of this page.</p>
 <ul>
 <li><a href="#svc-ads">Ads (Google AdMob)</a></li>
@@ -144,6 +144,9 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <h3 id="svc-play-games">Sign-in and cloud save: Google Play Games (Android), Game Center and iCloud (iPhone, iPad)</h3>
 <p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#moonmash">Moonmash</a>, <a href="#slide-bots">Slide Bots</a>.</p>
 <p>Our games let you sign in to <strong>Google Play Games</strong> on Android and to <strong>Game Center</strong> on iPhone and iPad. Signing in is optional: you can play the whole game without it, and the game never waits for it. Google or Apple handles the sign-in. From them the game gets your player name and player ID, keeps them on your device, and does not send them to us, to Analytics or to advertisers.</p><p>While you are signed in, the game keeps one copy of your progress in your own account, so you can continue on another device: in your Google account on Android (Play Games Saved Games), in your iCloud on iPhone and iPad (iCloud key-value storage). The copy holds your levels, stars and moves, Daily days and streak, streak freezes, hints, looks you earned and some settings. It holds no payment details and no purchases (the store restores those), and we cannot see it. Reset progress, while you are signed in, also resets that copy.</p><p>To delete the copy on Android: uninstall the game from your phones first, then in the Play Store app tap your profile picture, then <em>Settings &gt; General &gt; Play Games profile &gt; Privacy &amp; settings &gt; Your data &gt; Delete profile &amp; game data &gt; Delete individual game data</em> (<a href="https://support.google.com/googleplay/answer/9130646">Google's steps</a>). On iPhone and iPad: <em>Settings &gt; your name &gt; iCloud &gt; Storage</em> (or <em>Manage Account Storage</em>), then the game, then <em>Delete Data from iCloud</em> (<a href="https://support.apple.com/en-us/108922">Apple's steps</a>). More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center and privacy</a>.</p>
+<h3 id="svc-leaderboards">Leaderboards: Firebase Authentication and Cloud Firestore (Google)</h3>
+<p class="meta">Used by: <a href="#moonmash">Moonmash</a>.</p>
+<p>Some games have their own leaderboards. <strong>Nothing is sent until you tap Join.</strong> Then the game makes a <strong>random board ID</strong> for this install (an anonymous Firebase Authentication account: no name, email or phone number) and sends your best scores with a few facts about the run (such as its length, number of moves and biggest piece), the game version and the kind of phone (Android or iPhone). Other players see your score and a <strong>made-up name</strong> built from the game's own word lists; nobody can type a name or write anything. A top score also sends the run's list of moves, so we can replay it and check that it is real. Looking at a leaderboard sends nothing about you.</p><p>The scores are stored by Google in <strong>Cloud Firestore in the United States</strong>. Google LLC is certified under the EU-U.S. Data Privacy Framework (with its UK and Swiss extensions), and Firebase's data processing terms include the EU Standard Contractual Clauses. Weekly scores are deleted after about 8 weeks; all-time scores are kept until you leave. In the game, <em>Settings &gt; Leave the leaderboards</em> deletes your scores, your board name and the board ID at once. More: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h3 id="svc-reminders">Reminders (on your phone only)</h3>
 <p class="meta">Used by: <a href="#crate-crane">Crate Crane</a>, <a href="#moonmash">Moonmash</a>, <a href="#slide-bots">Slide Bots</a>.</p>
 <p>Some games can show a reminder notification. It is set up on your phone, and no information is sent anywhere for it. The phone asks your permission first, and you can turn reminders off in the game's Settings or in your phone's notification settings.</p>
@@ -160,6 +163,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <tr><th scope="row"><a href="#svc-crash">Crash reports (Crashlytics)</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-purchases">Purchases</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-play-games">Sign-in and cloud save</a></th><td class="yes">Yes, with cloud save</td><td class="yes">Yes, with cloud save</td><td class="yes">Yes, with cloud save</td></tr>
+<tr><th scope="row"><a href="#svc-leaderboards">Leaderboards (Firebase)</a></th><td class="no">No</td><td class="yes">Yes</td><td class="no">No</td></tr>
 <tr><th scope="row"><a href="#svc-reminders">Reminders (local)</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 </tbody>
 </table>
@@ -175,6 +179,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><a href="#svc-play-games">Sign-in and cloud save</a></li>
 <li><a href="#svc-reminders">Reminders (local)</a></li>
 </ul>
+<p>It does not use: Leaderboards (Firebase).</p>
 <p>Things you can buy: no banner or ads between levels, a starter pack, hint packs.</p>
 <ul>
 <li>Reminders: at most one notification a day, in the evening, none on a day you already opened the game, and none after a week away. The phone asks your permission first.</li>
@@ -191,11 +196,13 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><a href="#svc-crash">Crash reports (Crashlytics)</a></li>
 <li><a href="#svc-purchases">Purchases</a></li>
 <li><a href="#svc-play-games">Sign-in and cloud save</a></li>
+<li><a href="#svc-leaderboards">Leaderboards (Firebase)</a></li>
 <li><a href="#svc-reminders">Reminders (local)</a></li>
 </ul>
 <p>Things you can buy: no banner or ads between games.</p>
 <ul>
 <li>Sign-in and cloud save: optional Google Play Games (Android) or Game Center (iPhone, iPad). While you are signed in, one copy of your progress (your best score, runs and the sky map) is kept in your own Google account or iCloud, never with us; purchases are not in it.</li>
+<li>Leaderboards (This week and All time, inside the game): nothing is sent until you tap Join. Then Moonmash makes a random board ID for this install (an anonymous Firebase account: no name, email or phone number) and sends your best scores with the run&#x27;s biggest body, number of drops and length, the game version and the kind of phone; for a top-100 score also the run&#x27;s list of drops, so we can replay it and check it is real. Other players see your score, your biggest body and a made-up name such as &quot;Zoomy Comet 42&quot;, picked from the game&#x27;s own words (you cannot type a name). The scores are stored with Google (Cloud Firestore) in the United States: Google is certified under the EU-U.S. Data Privacy Framework and Firebase&#x27;s terms include the EU Standard Contractual Clauses, so players in the EU, UK and Switzerland can join too. Weekly scores are deleted after about 8 weeks; all-time scores stay until you leave. Settings &gt; Leave the leaderboards deletes your scores, board name and board ID at once. Looking at the leaderboards sends nothing about you.</li>
 </ul>
 <h3 id="slide-bots">Slide Bots: Logic Puzzle</h3>
 <p class="meta">Android.</p>
@@ -209,6 +216,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><a href="#svc-play-games">Sign-in and cloud save</a></li>
 <li><a href="#svc-reminders">Reminders (local)</a></li>
 </ul>
+<p>It does not use: Leaderboards (Firebase).</p>
 <p>Things you can buy: Premium, no ads between levels, hint packs, board themes, streak freezes.</p>
 <ul>
 <li>The Daily reminder: at most one notification a day, around the time you usually play, and none on days you already played the Daily. To pick the time and the words it keeps a few recent opening times and taps on your phone only.</li>
@@ -227,7 +235,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <p>In the European Economic Area and the UK, the legal bases we rely on are: your consent for analytics and personalised ads; our legitimate interest in keeping the games free with non-personalised ads, preventing ad fraud and fixing crashes; and performing our contract with you to deliver purchases.</p>
 
 <h2 id="sharing">Who receives data</h2>
-<p>Data leaves your phone only to the services named above: Google (AdMob, Firebase and, on Android, Google Play) and, for purchases and backup on iPhone, Apple. We see only summaries and crash reports in Google's Firebase console; we cannot see your purchases' payment details, your backups or your saved games.</p>
+<p>Data leaves your phone only to the services named above: Google (AdMob, Firebase and, on Android, Google Play) and, for purchases and backup on iPhone, Apple. We see only summaries and crash reports in Google's Firebase console, and in games with leaderboards the scores and made-up names on the boards (see Leaderboards above); we cannot see your purchases' payment details, your backups or your saved games.</p>
 <p>We use these services only under their data protection terms (for example Google's Ads and Firebase data processing terms), which require them to protect your data at least as well as this policy describes. Google and Apple may process data in the United States and other countries, with the safeguards their policies describe (such as the EU Standard Contractual Clauses).</p>
 <p>We do not sell your personal information for money. Under some US state laws, letting an ad network use device data to show personalised ads can count as &quot;sharing&quot; or &quot;targeted advertising&quot;; you can opt out as described in <a href="#consent">Your consent choices</a>. We may also disclose information if the law requires it.</p>
 
@@ -236,6 +244,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><strong>On your phone:</strong> until you reset progress or uninstall the game.</li>
 <li><strong>Analytics (Firebase):</strong> data tied to the random install ID is kept for at most 14 months, then deleted by Google.</li>
 <li><strong>Crash reports (Crashlytics):</strong> kept for 90 days, then deleted by Google.</li>
+<li><strong>Leaderboards</strong> (only in games that have them, after you tap Join): weekly scores about 8 weeks, all-time scores until you leave the leaderboards.</li>
 <li><strong>Ads (AdMob) and purchases (Google Play, Apple):</strong> kept by Google and Apple as their privacy policies describe.</li>
 <li><strong>Emails you send us:</strong> kept as long as we need them to answer you and handle your request, then deleted.</li>
 </ul>
@@ -255,6 +264,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li><strong>On your phone:</strong> uninstall the game, or use <em>Settings &gt; Reset progress</em> in the game.</li>
 <li><strong>Analytics, crash reports and ads:</strong> email us and we will ask Google to delete analytics data tied to your install. Resetting or deleting your advertising ID (see <a href="#consent">Your consent choices</a>) also breaks the link to earlier ad data.</li>
 <li><strong>Saved games in Google Play Games</strong> (only in games that use it): see that service above for Google's steps.</li>
+<li><strong>Leaderboards</strong> (only in games that have them): <em>Settings &gt; Leave the leaderboards</em> in the game deletes your scores, your board name and the board ID at once. Without the game (uninstalled), email us the game's name and your board name.</li>
 </ul>
 
 <h2 id="website">This website</h2>
