@@ -56,11 +56,22 @@ td.no{color:var(--muted)}
 .game p{margin:0}
 .meta{color:var(--muted);font-size:.9rem}
 .links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:4px;font-size:.95rem}
-.btn{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:8px 16px}
+.btn{display:inline-flex;align-items:center;min-height:48px;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;border-radius:999px;padding:8px 18px}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
 .soon{display:inline-block;border:1px dashed var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);font-size:.9rem}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin:1em 0}
 .hero{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
 .hero img{width:min(320px,80%);height:auto;margin:8px 0 12px}
+.game-hero .hero-art{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 18px}
+.game-hero .game-head img{width:72px;height:72px;border-radius:17px}
+.game-hero h1{margin:0}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;list-style:none;margin:8px 0 20px;padding:4px 0 10px}
+.shots li{flex:none;margin:0;scroll-snap-align:start}
+.shots img{display:block;width:180px;height:auto;border-radius:14px;border:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:0 0 1em}
+.facts dt{font-weight:600}
+.facts dd{margin:0}
+@media (max-width:480px){.facts{grid-template-columns:1fr;gap:0}.facts dd{margin-bottom:8px}}
 details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--card)}
 summary{cursor:pointer;font-weight:600}
 details[open] summary{margin-bottom:6px}
@@ -157,7 +168,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <table>
 <thead><tr><th scope="col">Service</th><th scope="col"><a href="#crate-crane">Crate Crane</a></th><th scope="col"><a href="#critter-splash">Critter Splash</a></th><th scope="col"><a href="#moonmash">Moonmash</a></th><th scope="col"><a href="#slide-bots">Slide Bots</a></th></tr></thead>
 <tbody>
-<tr><th scope="row">Platforms</th><td>Android and iPhone</td><td>Android and iPhone</td><td>Android and iPhone</td><td>Android</td></tr>
+<tr><th scope="row">Platforms</th><td>Android and iPhone</td><td>Android and iPhone</td><td>Android and iPhone</td><td>Android and iPhone</td></tr>
 <tr><th scope="row"><a href="#svc-ads">Ads (Google AdMob)</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-analytics">Analytics (Firebase)</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row"><a href="#svc-crash">Crash reports (Crashlytics)</a></th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
@@ -222,7 +233,7 @@ footer.site ul{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:0
 <li>Rows on the leaderboards marked with a robot are computer players made by the game on your phone; they are not people and hold no one&#x27;s data.</li>
 </ul>
 <h3 id="slide-bots">Slide Bots: Logic Puzzle</h3>
-<p class="meta">Android.</p>
+<p class="meta">Android and iPhone.</p>
 <p>Slide Bots has its own privacy policy, which is the full policy for that game: <a href="https://ido-kadosh.github.io/slide-bots-privacy/">https://ido-kadosh.github.io/slide-bots-privacy/</a>. The summary here says the same in brief.</p>
 <p>It uses:</p>
 <ul>

@@ -10,6 +10,10 @@ store forms.
 `brand.json` and each game's `docs/site.json`. Change the facts or the
 wording there, run the script, and push this repo.
 
+`robots.txt` and `sitemap.xml` are built too (every crawler allowed, search
+and AI alike), and so are the game pages (`/<game>/`) with their pictures
+(`<game>/img/`, `press/<game>/`).
+
 **Kept by hand (the builder never touches them):**
 - `app-ads.txt`: AdMob reads it at the root of the developer website. Keep it exactly.
 - `play-*/`: hidden web previews of games in progress.
