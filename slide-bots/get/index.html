@@ -64,9 +64,19 @@ footer{width:100%;max-width:400px;font-size:.8rem;padding-bottom:10px}
 var play=document.getElementById("play"),stores=document.getElementById("stores");
 // The phone's own store first (both stay on the page; nothing opens by itself).
 if(/android/i.test(navigator.userAgent)){stores.className+=" android";stores.insertBefore(play,stores.firstChild);}
-// ?from=instagram: Google Play's install referrer, so Play Console shows where installs came from.
-var m=/[?&]from=([A-Za-z0-9_.-]{1,24})(?:&|#|)/.exec(location.search);
-if(m){play.href+=(play.href.indexOf("?")<0?"?":"&")+"referrer="+encodeURIComponent("utm_source="+m[1].toLowerCase()+"&utm_medium=bio");}
+// Where the visit came from goes to Google Play as the install referrer, so Play Console shows
+// where installs came from, with a plain link in every bio (no ?from= for people to see).
+// 1) ?from=<word> still wins when a link carries it. 2) Instagram, TikTok, Facebook and Threads open
+// links in their own in-app browser, which names itself in the user agent. 3) Else the referring site.
+var src="",ua=navigator.userAgent,m=/[?&]from=([A-Za-z0-9_.-]{1,24})(?:&|#|$)/.exec(location.search);
+if(m){src=m[1].toLowerCase();}
+else if(/Instagram/.test(ua)){src="instagram";}
+else if(/musical_ly|TikTok|BytedanceWebview|trill_/i.test(ua)){src="tiktok";}
+else if(/Barcelona/.test(ua)){src="threads";}
+else if(/FBAN|FBAV|FB_IAB/.test(ua)){src="facebook";}
+else{var r=/^https?:\/\/(?:[a-z0-9-]+\.)*?(instagram|tiktok|facebook|threads|youtube|reddit|t)\.(?:com|net|co)\b/i.exec(document.referrer);
+ if(r){src=r[1].toLowerCase()=="t"?"x":r[1].toLowerCase();}}
+if(src){play.href+=(play.href.indexOf("?")<0?"?":"&")+"referrer="+encodeURIComponent("utm_source="+src+"&utm_medium="+(m||/instagram|tiktok/.test(src)?"bio":"social"));}
 })();
 </script>
 </body>
